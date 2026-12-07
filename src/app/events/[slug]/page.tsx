@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -7,6 +8,13 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { donationUrl, events, formatEventDate, getEvent, pastEvents } from "@/lib/events";
 
 export function generateStaticParams() { return events.filter((event) => event.published).map((event) => ({ slug: event.slug })); }
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const event = getEvent(slug);
+  if (!event) return {};
+  return pageMetadata(`${event.title} | Rosewill Loving Arms`, event.summary, `/events/${event.slug}/`, event.isSample);
+}
 
 export default async function EventDetailPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;

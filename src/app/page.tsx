@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo";
 import { assetPath } from "@/lib/utils";
 import { CinematicVideo } from "@/components/CinematicVideo";
 import { DonationButton } from "@/components/DonationButton";
@@ -9,6 +10,9 @@ const strengths = [
   ["02", "Trauma-focused care", "Trauma Focused Cognitive Behavioral Therapy (TF-CBT) and individualized care designed around each girl's needs."],
   ["03", "On-site support", "Most services are provided at the home, reducing the need for girls to be exposed to the public while receiving care."],
 ];
+
+
+export const metadata = pageMetadata("Rosewill Loving Arms Covenant House | Survivor Support", "Learn about Rosewill Loving Arms Covenant House and its mission to support youth survivors of sexual trauma with safe housing and care.", "/");
 
 export default function HomePage() {
   return (

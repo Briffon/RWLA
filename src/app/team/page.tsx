@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import { BioModal } from "@/components/BioModal";
@@ -5,6 +6,9 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { additionalTeamMembers, boardMembers, founder } from "@/lib/team";
 import { donationUrl } from "@/lib/events";
+
+
+export const metadata = pageMetadata("Founder and Leadership | Rosewill Loving Arms", "Meet Wileen Stokes, founder of Rosewill Loving Arms Covenant House, and learn about the organization’s leadership.", "/team/");
 
 export default function TeamPage() {
   return (

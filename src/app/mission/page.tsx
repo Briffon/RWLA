@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo";
 import { assetPath } from "@/lib/utils";
 import Image from "next/image";
 import { DonationButton } from "@/components/DonationButton";
@@ -5,12 +6,15 @@ import { CinematicVideo } from "@/components/CinematicVideo";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 
+
+export const metadata = pageMetadata("Our Mission | Rosewill Loving Arms Covenant House", "Explore Rosewill Loving Arms’ mission of supportive housing, advocacy and resources for people recovering from sexual trauma.", "/mission/");
+
 export default function MissionPage() {
   return <>
     <SiteHeader />
     <main className="mission-page">
       <section className="mission-hero mission-hero-media">
-        <CinematicVideo priority src={assetPath("/media/mission.mp4")} alt="A safe, welcoming bedroom" />
+        <CinematicVideo priority src={assetPath("/media/mission.mp4")} poster={assetPath("/media/mission-poster.webp")} alt="A safe, welcoming bedroom" />
         <div className="mission-hero-shade" />
         <div className="shell">
           <p className="eyebrow">Rosewill Loving Arms Covenant House</p>
