@@ -1,5 +1,7 @@
 "use client";
 
+import { assetPath } from "@/lib/utils";
+
 import Image from "next/image";
 import Link from "next/link";
 import { FormEvent, useRef, useState } from "react";
@@ -76,7 +78,7 @@ export function ContactExperience() {
             <h1>Let&apos;s Make a <em>Difference Together.</em></h1>
             <p>Whether you&apos;re interested in volunteering, supporting our fundraising efforts, exploring a partnership, or simply learning more about Rosewill Loving Arms, we&apos;d love to hear from you.</p>
           </div>
-          <figure className="contact-hero-image"><Image src="/Rosewill/media/sisterhood-embrace-poster.webp" alt="Women embracing in support" fill priority sizes="(max-width: 760px) 100vw, 42vw" /></figure>
+          <figure className="contact-hero-image"><Image src={assetPath("/media/sisterhood-embrace-poster.webp")} alt="Women embracing in support" fill priority sizes="(max-width: 760px) 100vw, 42vw" /></figure>
         </div>
       </section>
 
@@ -121,7 +123,7 @@ export function ContactExperience() {
       <section className="contact-leadership">
         <div className="shell"><div className="contact-section-heading"><p className="eyebrow">Relationships that matter</p><h2>Connect With Our <em>Leadership.</em></h2><p>Our leadership team welcomes opportunities to build relationships, answer questions, and strengthen our community.</p></div>
           <div className="leadership-card-grid">
-            <article className="leadership-card wileen-contact"><Image src="/Rosewill/images/wileen-stokes.jpg" alt="Wileen Stokes" width={140} height={206} /><div><p className="eyebrow">Founder</p><h3>Wileen Stokes</h3><p>For questions about Rosewill Loving Arms, community involvement, and organizational initiatives, connect with Wileen.</p><a className="text-link" href="mailto:wileen@rosewill.org">Contact Wileen &rarr;</a></div></article>
+            <article className="leadership-card wileen-contact"><Image src={assetPath("/images/wileen-stokes.jpg")} alt="Wileen Stokes" width={140} height={206} /><div><p className="eyebrow">Founder</p><h3>Wileen Stokes</h3><p>For questions about Rosewill Loving Arms, community involvement, and organizational initiatives, connect with Wileen.</p><a className="text-link" href="mailto:wileen@rosewill.org">Contact Wileen &rarr;</a></div></article>
             <article className="leadership-card board-contact"><p className="eyebrow">Board of directors</p><h3>Build something meaningful together.</h3><p>Reach out about community partnerships, volunteering, fundraising initiatives, or opportunities to support Rosewill&apos;s mission.</p><button className="text-link text-button" type="button" onClick={() => selectInquiry("Contact Leadership")}>Contact the Board &rarr;</button><Link className="text-link" href="/team/">Meet our team &rarr;</Link></article>
           </div>
         </div>

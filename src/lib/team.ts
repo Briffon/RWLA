@@ -1,3 +1,4 @@
+import { assetPath } from "@/lib/utils";
 export type TeamProfile = {
   id: string;
   slug: string;
@@ -23,7 +24,7 @@ export const teamProfiles: TeamProfile[] = [
     category: "Founder",
     shortBio: "Founder and advocate for people who have experienced sexual trauma.",
     fullBio: "Wileen is an adult survivor of childhood sexual abuse. Her greatest accomplishment is giving back to her community and advocating for victims who have experienced sexual trauma. She believes that if she overcame being a victim, so can every human being.",
-    image: "/Rosewill/images/wileen-stokes.jpg",
+    image: assetPath("/images/wileen-stokes.jpg"),
     imageAlt: "Wileen Stokes",
     displayOrder: 1,
     featured: true,

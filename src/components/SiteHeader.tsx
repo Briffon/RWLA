@@ -1,3 +1,4 @@
+import { assetPath } from "@/lib/utils";
 import Link from "next/link";
 import { DonationButton } from "@/components/DonationButton";
 
@@ -6,7 +7,7 @@ export function SiteHeader() {
     <header className="site-header">
       <div className="shell nav">
         <Link className="brand" href="/" aria-label="Rosewill Loving Arms home">
-          <img className="nav-logo" src="/Rosewill/logos/rosewill-logo-enhanced.png" alt="Rosewill Loving Arms Covenant House" />
+          <img className="nav-logo" src={assetPath("/logos/rosewill-logo-enhanced.png")} alt="Rosewill Loving Arms Covenant House" />
         </Link>
         <div className="nav-actions">
           <nav className="links primary-links" aria-label="Primary navigation">

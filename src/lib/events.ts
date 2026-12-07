@@ -1,3 +1,4 @@
+import { assetPath } from "@/lib/utils";
 export type EventRecord = {
   id: string;
   slug: string;
@@ -34,7 +35,7 @@ export const events: EventRecord[] = [
     locationName: "Sample Community Venue",
     address: "Gray Court, SC",
     coordinates: { lat: 34.6087, lng: -82.1134 },
-    coverImage: "/Rosewill/images/events/community-table.jpg",
+    coverImage: assetPath("/images/events/community-table.jpg"),
     registrationUrl: "mailto:wileen@rosewill.org?subject=Community%20Open%20House%20Interest",
     published: true,
     isSample: true,
@@ -49,7 +50,7 @@ export const events: EventRecord[] = [
     time: "6:30 PM - 7:30 PM",
     locationName: "Virtual Event",
     isVirtual: true,
-    coverImage: "/Rosewill/images/events/community-connection.jpg",
+    coverImage: assetPath("/images/events/community-connection.jpg"),
     registrationUrl: "mailto:wileen@rosewill.org?subject=Caregiver%20Connection%20Circle%20Interest",
     published: true,
     isSample: true,
@@ -64,11 +65,11 @@ export const events: EventRecord[] = [
     time: "Community gathering",
     locationName: "Sample Community Venue",
     address: "Gray Court, SC",
-    coverImage: "/Rosewill/images/events/community-conversation.jpg",
+    coverImage: assetPath("/images/events/community-conversation.jpg"),
     galleryImages: [
-      "/Rosewill/images/events/community-conversation.jpg",
-      "/Rosewill/images/events/community-gathering.jpg",
-      "/Rosewill/images/events/community-table.jpg",
+      assetPath("/images/events/community-conversation.jpg"),
+      assetPath("/images/events/community-gathering.jpg"),
+      assetPath("/images/events/community-table.jpg"),
     ],
     photoCount: 3,
     published: true,
@@ -84,10 +85,10 @@ export const events: EventRecord[] = [
     time: "Community gathering",
     locationName: "Sample Community Venue",
     address: "Gray Court, SC",
-    coverImage: "/Rosewill/images/events/community-gathering.jpg",
+    coverImage: assetPath("/images/events/community-gathering.jpg"),
     galleryImages: [
-      "/Rosewill/images/events/community-gathering.jpg",
-      "/Rosewill/images/events/community-connection.jpg",
+      assetPath("/images/events/community-gathering.jpg"),
+      assetPath("/images/events/community-connection.jpg"),
     ],
     photoCount: 2,
     published: true,
